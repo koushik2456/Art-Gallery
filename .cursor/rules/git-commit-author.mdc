@@ -1,0 +1,26 @@
+---
+description: Git commits must always be authored as vinay koushik, never as Cursor Agent
+alwaysApply: true
+---
+
+# Git commit author
+
+When creating git commits in this project:
+
+- **Never** commit as "Cursor Agent", "cursor", or any AI/tool identity.
+- **Always** use this author for every commit:
+
+```
+vinay koushik <vinaykoushiktelukuntla@gmail.com>
+```
+
+- Do **not** run `git config` to change global or local user.name/user.email.
+- Pass the author explicitly on each commit:
+
+```bash
+git commit --author="vinay koushik <vinaykoushiktelukuntla@gmail.com>" -m "Your message"
+```
+
+- **Never** add `Co-authored-by: Cursor` or any Cursor/agent co-author trailer to commit messages.
+- Only create commits when the user explicitly asks.
+- Never commit `.env`, `db.sqlite3`, `media/`, or `venv/`.
